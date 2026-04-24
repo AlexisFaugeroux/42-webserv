@@ -1,0 +1,6 @@
+.DS_Store
+/objs
+webserv
+**/*.o
+upload/
+*.txt
